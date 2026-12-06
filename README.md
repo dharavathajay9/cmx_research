@@ -46,14 +46,13 @@ Everything else — code, notebooks, logs, CSV/JSON metrics, reports and the
 curated comparison figures — is tracked. The environment is pinned in
 `requirements.txt` (Python 3.10, torch 2.14.1, timm 1.0.30).
 
-## Standalone per-experiment repositories
+## Single repository
 
-Each experiment is also published on its own, split from this tree:
+All of this research lives here, in this one repository: the baseline (E0) and
+every experiment E1–E5 plus CRD-Net are directories under `source_projects/`,
+alongside the shared report and figure assets.
 
-- [`cmx_e0`](https://github.com/dharavathajay9/cmx_e0) — `source_projects/CMX_Original`
-- [`cmx_e1`](https://github.com/dharavathajay9/cmx_e1) — `source_projects/CMX_E1`
-- [`cmx_e2`](https://github.com/dharavathajay9/cmx_e2) — `source_projects/CMX_E2`
-- [`cmx_e3`](https://github.com/dharavathajay9/cmx_e3) — `source_projects/CMX_E3`
-- [`cmx_e4`](https://github.com/dharavathajay9/cmx_e4) — `source_projects/CMX_E4`
-- [`cmx_e5`](https://github.com/dharavathajay9/cmx_e5) — `source_projects/CMX_E5`
-- [`crd_net`](https://github.com/dharavathajay9/crd_net) — `source_projects/CRD_Net`
+The tree used to be split across separate per-experiment repositories
+(`cmx_e0`, `cmx_e1`, `cmx_e2`, `cmx_e3`, `cmx_e4`, `cmx_e5`, `crd_net`). Those
+repos are retired and nothing is maintained in them any more — the folders above
+are a byte-for-byte superset, so clone this repository only.
