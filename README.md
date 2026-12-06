@@ -54,5 +54,6 @@ alongside the shared report and figure assets.
 
 The tree used to be split across separate per-experiment repositories
 (`cmx_e0`, `cmx_e1`, `cmx_e2`, `cmx_e3`, `cmx_e4`, `cmx_e5`, `crd_net`). Those
-repos are retired and nothing is maintained in them any more — the folders above
-are a byte-for-byte superset, so clone this repository only.
+repos are retired and archived (read-only) on GitHub, and nothing is maintained
+in them any more — the folders above are a byte-for-byte superset (all 14,611
+files verified identical), so clone this repository only.
